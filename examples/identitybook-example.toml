@@ -1,0 +1,36 @@
+[identity]
+title = "Example visual identity"
+project = "Example Artist"
+narrative = "Fictional identity narrative for local review only."
+requirements_basis = "Fictional art-direction declarations, not a live brand audit, platform requirement, font inventory, or rights review."
+
+[[colours]]
+position = 1
+id = "ink"
+role = "Primary background"
+hex = "#191817"
+usage = "Fictional base field."
+state = "locked"
+
+[[colours]]
+position = 2
+id = "signal"
+role = "Primary accent"
+hex = "#A07850"
+usage = "Fictional restrained accent."
+state = "draft"
+
+[[type_roles]]
+position = 1
+id = "display"
+role = "Display text"
+font_families = ["Example Display", "Arial", "sans-serif"]
+usage = "Fictional title treatment."
+state = "locked"
+
+[[motifs]]
+position = 1
+id = "grain"
+label = "Fine grain"
+guidance = "Fictional texture direction."
+state = "draft"
